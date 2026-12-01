@@ -1,0 +1,1 @@
+<span class="pill {% if p.cantidad == 0 %}zero{% elif p.cantidad <= p.stock_minimo %}low{% endif %}">{% if not p.activo %}Inactivo{% else %}{{ p.estado }}{% endif %}</span>

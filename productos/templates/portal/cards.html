@@ -1,0 +1,1 @@
+<div class="row g-3 mb-3">{% for a in articulos %}<div class="col-md-4"><article class="feature h-100"><span>TECNOLOGÍA · {{ a.fecha|date:'d/m/Y' }}</span><h3>{{ a.titulo }}</h3><p>{{ a.resumen }}</p><a href="{% url 'articulo' a.pk %}">Leer artículo →</a></article></div>{% empty %}<p>No hay artículos publicados todavía.</p>{% endfor %}</div>
